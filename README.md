@@ -46,7 +46,7 @@ A ready-to-use workspace for UNICEF Somalia staff to work with [Claude Code](htt
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/awkoombe/quickstart.git ~/Documents/MY-WORKSPACE
+git clone <REPO_URL> ~/Documents/MY-WORKSPACE
 cd ~/Documents/MY-WORKSPACE
 
 # 2. Run setup — installs all skills and plugins
@@ -80,4 +80,4 @@ This produces cleaner results than generating PDFs directly.
 
 ## Maintained By
 
-UNICEF Somalia — Digital Impact Division
+UNICEF Somalia
