@@ -6,9 +6,10 @@ A ready-to-use workspace for UNICEF Somalia staff to work with [Claude Code](htt
 
 | File | Purpose |
 |------|---------|
+| `setup.sh` | **Run first** — installs all document skills and plugins |
 | `CLAUDE.md` | Project config — auto-loaded every session. Edit the Staff Context section with your details |
 | `UNICEF_Branding_Settings.md` | Full UNICEF visual identity (colors, typography, tables, headers/footers) |
-| `.claude/settings.local.json` | Pre-approved permissions for common tools |
+| `.claude/settings.local.json` | Pre-approved permissions for common tools and skills |
 | `ONBOARDING_PROMPT.md` | First-run prompt — Claude scans your files and builds your folder structure |
 
 ## Tools & Skills
@@ -38,27 +39,29 @@ A ready-to-use workspace for UNICEF Somalia staff to work with [Claude Code](htt
 ## Setup
 
 ### Prerequisites
-- [Claude Code](https://claude.com/claude-code) installed
+- [Claude Code](https://claude.com/claude-code) installed (`npm install -g @anthropic-ai/claude-code`)
 - macOS, Windows, or Linux
 
 ### Steps
 
-1. **Clone this repo**
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/unicef-claude-starter.git ~/Documents/MY-WORKSPACE
-   ```
+```bash
+# 1. Clone the repo
+git clone https://github.com/awkoombe/quickstart.git ~/Documents/MY-WORKSPACE
+cd ~/Documents/MY-WORKSPACE
 
-2. **Edit CLAUDE.md** — Open the file and fill in the Staff Context section with your name, title, section, and focus areas.
+# 2. Run setup — installs all skills and plugins
+chmod +x setup.sh
+./setup.sh
 
-3. **Drop your existing files** into the folder (optional) — if you have work files, put them in the root. The onboarding prompt will help organize them.
+# 3. Edit CLAUDE.md — fill in your name, title, section, focus areas
+# (use any text editor)
 
-4. **Launch Claude Code**
-   ```bash
-   cd ~/Documents/MY-WORKSPACE
-   claude
-   ```
+# 4. Launch Claude Code
+claude
 
-5. **Paste the onboarding prompt** from `ONBOARDING_PROMPT.md` — Claude will scan your files, propose a folder structure, and set everything up with your approval at each step.
+# 5. Paste the onboarding prompt from ONBOARDING_PROMPT.md
+# Claude will scan your files, propose folders, and set everything up
+```
 
 ## Document Workflow
 
